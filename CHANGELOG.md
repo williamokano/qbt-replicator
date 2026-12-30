@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.1](https://github.com/williamokano/qbt-replicator/compare/v0.5.0...v0.5.1) (2026-12-30)
+
+
+### Build
+
+* **deps:** Bump golang from 1.27.3-alpine to 1.27.5-alpine ([#32](https://github.com/williamokano/qbt-replicator/issues/32)) ([13a8546](https://github.com/williamokano/qbt-replicator/commit/13a854637472fb80bcc52a2fe71a65ae8d5b2392))
+* **deps:** Bump the actions group across 1 directory with 4 updates ([#31](https://github.com/williamokano/qbt-replicator/issues/31)) ([4b11188](https://github.com/williamokano/qbt-replicator/commit/4b1118846eae979969d247e1b06c7185b0819d53))
+* **deps:** Bump the go-deps group with 2 updates ([#24](https://github.com/williamokano/qbt-replicator/issues/24)) ([febaa66](https://github.com/williamokano/qbt-replicator/commit/febaa666421267ba8efc216f30f3c2e7a94c01fe))
+
 ## [0.5.0](https://github.com/williamokano/qbt-replicator/compare/v0.4.0...v0.5.0) (2026-10-24)
 
 
